@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>油分け算パズル</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <h1>油分け算パズル</h1>
+
+    <div class="controls-top">
+      <label for="preset-select">問題：</label>
+      <select id="preset-select"></select>
+    </div>
+
+    <div class="goal-display" id="goal-display"></div>
+
+    <div class="glasses-area" id="glasses-area"></div>
+
+    <p class="guide" id="guide">移したい容器をクリックしてください</p>
+
+    <div class="stats">
+      手数：<strong id="move-count">0</strong>
+    </div>
+
+    <div class="buttons">
+      <button id="undo-btn" class="btn btn-secondary" disabled>↩ 一手戻る</button>
+      <button id="reset-btn" class="btn btn-primary">リセット</button>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <h2>クリア！</h2>
+      <p id="modal-message"></p>
+      <button id="modal-close" class="btn btn-primary">もう一度</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>
